@@ -44,15 +44,19 @@
         <input type="date" id="dob" name="dob" required />
     </p>
 
-    <p>
-        <label for="gender">Gender:</label>
-        <input type="radio" id="male" name="gender" value="male" required />
-        <label for="male">Male</label>  
-        <input type="radio" id="female" name="gender" value="female" required />
-        <label for="female">Female</label>
-        <input type="radio" id="prefer_not_to_say" name="gender" value="prefer_not_to_say" required />
-        <label for="Prefer_not_to_say">Prefer_not_to_say</label>
-    </p>
+<fieldset>
+    <legend>Gender:</legend>
+
+    <input type="radio" id="male" name="gender" value="male" required />
+    <label for="male">Male</label>
+    <br />
+
+    <input type="radio" id="female" name="gender" value="female" />
+    <label for="female">Female</label>
+    <br />
+
+    <input type="radio" id="prefer_not_to_say" name="gender" value="prefer_not_to_say" />
+    <label for="prefer_not_to_say">Prefer not to say</label>
 </fieldset>
 
 <fieldset>
@@ -89,10 +93,10 @@
 </p>
 </fieldset>
 
-
+<fieldset>
   <legend>Message</legend>
   <textarea name="Additional_Message" id="additional_message" rows="4" cols="50" placeholder="Enter your message here..."></textarea>
-
+</fieldset>
 
 <button type="submit">Submit Registration</button> <button type="reset">Reset Form</button>
     </form>
