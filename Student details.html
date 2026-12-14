@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+  </head>
+  <body>
+    <h1>Student Registration Form</h1>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Student Details</legend>
+        <p></p>
+        <label for="name">FullName:</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="John Doe"
+          required
+        />
+      </p>
+
+        <p>
+            <label for="email">Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="johndoe@gmail.com"
+          required
+        /> </p>
+
+      <p>
+        <label for="password">Password:</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Enter your password"
+          required
+        />
+      </p>
+
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Personal Details</legend>
+    <p>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required />
+    </p>
+
+    <p>
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male" required />
+        <label for="male">Male</label>  
+        <input type="radio" id="female" name="gender" value="female" required />
+        <label for="female">Female</label>
+        <input type="radio" id="prefer_not_to_say" name="gender" value="prefer_not_to_say" required />
+        <label for="Prefer not to say">Prefer not to say</label>
+    </p>
+</fieldset>
+
+<fieldset>
+  <legend>Course Selection</legend>
+  <select name="course" id="course" required>
+    <option value="">Select Course</option>
+    <option value="html">HTML</option>
+    <option value="css">CSS</option>
+    <option value="javascript">JavaScript</option>
+  </select>
+</fieldset>
+
+<fieldset>
+  <legend>Interests</legend>
+    <input type="checkbox" id="football" name="interests" value="football" />
+    <label for="football">Football</label>
+    <input type="checkbox" id="reading" name="interests" value="reading" />
+    <label for="reading">Reading</label>
+    <input type="checkbox" id="travelling" name="interests" value="travelling" />
+    <label for="travelling">Travelling</label>
+    <input type="checkbox" id="music" name="interests" value="music" />
+    <label for="music">Music</label>
+    <input type="checkbox" id="gaming" name="interests" value="gaming" />
+    <label for="gaming">Gaming</label>
+    <input type="checkbox" id="cooking" name="interests" value="cooking" />
+    <label for="cooking">Cooking</label>
+    <input type="checkbox" id="dancing" name="interests" value="dancing" />
+    <label for="dancing">Dancing</label>
+    <input type="checkbox" id="coding" name="interests" value="coding" />
+    <label for="coding">Coding</label>
+<p><label for="other_interests">Other Interests:</label></p>
+<textarea name="other_interests" id="other_interests" rows="4" cols="50" placeholder="Enter your other interests here..."></textarea></p>
+</fieldset>
+
+<p>
+  <legend>Message</legend>
+  <textarea name="Additional Message" id="additional message" rows="4" cols="50" placeholder="Enter your message here..."></textarea>
+</p>
+
+<button type="submit">Submit Registration</button> <button type="reset">Reset Form</button>
+    </form>
+  </body>
+</html>
